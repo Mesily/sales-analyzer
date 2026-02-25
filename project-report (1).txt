@@ -1,0 +1,33 @@
+Student Project Report
+
+Do the following:
+
+1. In the table below, list the dates, amount of time spent, and
+description of the work that you did on your project. Follow the example
+that is in the first row of the table below. Include the time you spent
+doing any of the following:
+    a. discussing your project with your teacher, tutor, or fellow students
+    b. researching by reading articles and watching applicable videos
+    c. designing your project by drawing diagrams and other applicable documents
+    d. writing experimental code
+    d. writing code for your project
+    e. writing test functions
+    f. debugging your code
+    g. any other activity that helped you complete your project
+
+
+            Time Spent
+   Date       (hours)   Description of Work
+----------  ----------  -------------------------
+2025-12-07      3    Researching to understand the required functions and tests for my project
+2025-12-08      3    Watched videos on functions and arranged the Csv file
+2025-12-08      4    wrote practice code for 4 functions: read_sales_data(), calculate_daily_profit(), calculate_summary() 		     and display_report()
+2025-12-09	2    Wrote code for 2 test functions
+2025-12-10	3    debug and finalized the entire code
+
+
+
+
+2. In Canvas, submit this completed text file, your Python program, your
+Python test file, and any project data files such as .txt and .csv files and
+link to video walkthrough if needed.
